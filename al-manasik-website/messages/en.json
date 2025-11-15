@@ -1,0 +1,247 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "hajj": "Hajj Packages",
+    "umrah": "Umrah Packages",
+    "gallery": "Gallery",
+    "faq": "FAQ",
+    "contact": "Contact Us",
+    "booking": "Book Now"
+  },
+  "home": {
+    "hero": {
+      "title": "Al-Manasik Hajj & Umrah Company",
+      "subtitle": "Your Spiritual Journey Begins With Us",
+      "description": "We provide the best Hajj and Umrah services with comfort, safety, and professionalism",
+      "cta": "Explore Our Packages",
+      "ctaSecondary": "Contact Us"
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Everything you need for a memorable spiritual journey",
+      "hajj": {
+        "title": "Hajj Trips",
+        "description": "Diverse Hajj packages to suit all needs and budgets"
+      },
+      "umrah": {
+        "title": "Umrah Trips",
+        "description": "Comfortable and safe Umrah throughout the year"
+      },
+      "visa": {
+        "title": "Visa Services",
+        "description": "We handle all visa procedures with ease"
+      },
+      "transport": {
+        "title": "Transportation",
+        "description": "Modern and comfortable buses with professional drivers"
+      },
+      "accommodation": {
+        "title": "Hotel Accommodation",
+        "description": "Carefully selected hotels near the Holy Mosques"
+      },
+      "support": {
+        "title": "Support & Follow-up",
+        "description": "Specialized team to serve you 24/7"
+      }
+    },
+    "packages": {
+      "title": "Our Featured Packages",
+      "subtitle": "Choose the package that suits you",
+      "viewAll": "View All Packages",
+      "from": "From",
+      "person": "per person",
+      "days": "days",
+      "bookNow": "Book Now"
+    },
+    "testimonials": {
+      "title": "Client Testimonials",
+      "subtitle": "What our clients say about our services"
+    },
+    "stats": {
+      "clients": "Happy Clients",
+      "years": "Years of Experience",
+      "trips": "Successful Trips",
+      "rating": "Client Rating"
+    },
+    "cta": {
+      "title": "Ready for Your Spiritual Journey?",
+      "subtitle": "Book now and enjoy the best services",
+      "button": "Book Your Trip"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Al-Manasik Hajj & Umrah Company",
+    "history": {
+      "title": "Our History",
+      "content": "Al-Manasik Hajj & Umrah Company was established with the goal of providing the best services to pilgrims and Umrah performers. We pride ourselves on our extensive experience in organizing religious trips and providing distinguished services that ensure the comfort and safety of our guests."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "To facilitate the performance of Hajj and Umrah rituals by providing comprehensive professional services that combine quality, comfort, and safety, while ensuring an unforgettable spiritual experience."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "content": "To be the first and best choice for everyone who wishes to perform Hajj and Umrah rituals, through excellence in service and continuous innovation."
+    },
+    "values": {
+      "title": "Our Values",
+      "trust": "Trust",
+      "trustDesc": "We build long-term relationships with our clients",
+      "quality": "Quality",
+      "qualityDesc": "We commit to the highest quality standards in our services",
+      "safety": "Safety",
+      "safetyDesc": "The safety of our clients is our top priority",
+      "professionalism": "Professionalism",
+      "professionalismDesc": "Professional team trained to the highest level"
+    },
+    "certificates": {
+      "title": "Licenses and Certificates",
+      "content": "Al-Manasik Company is licensed by the Ministry of Hajj and Umrah and holds all necessary certificates to provide Hajj and Umrah services."
+    }
+  },
+  "packages": {
+    "hajj": {
+      "title": "Hajj Packages",
+      "subtitle": "Choose the Hajj package that suits you"
+    },
+    "umrah": {
+      "title": "Umrah Packages",
+      "subtitle": "Choose the Umrah package that suits you"
+    },
+    "filter": {
+      "all": "All",
+      "economy": "Economy",
+      "standard": "Standard",
+      "vip": "VIP"
+    },
+    "details": {
+      "duration": "Duration",
+      "price": "Price",
+      "hotel": "Hotel",
+      "transport": "Transport",
+      "included": "Services Included",
+      "bookNow": "Book Now",
+      "sharePackage": "Share Package"
+    }
+  },
+  "booking": {
+    "title": "Booking Request",
+    "subtitle": "Fill out the form and we'll contact you soon",
+    "form": {
+      "fullName": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email",
+      "nationality": "Nationality",
+      "packageType": "Package Type",
+      "selectPackage": "Select Package",
+      "travelDate": "Travel Date",
+      "travelers": "Number of Travelers",
+      "notes": "Additional Notes",
+      "submit": "Submit Request",
+      "submitting": "Submitting..."
+    },
+    "success": {
+      "title": "Your request has been submitted successfully!",
+      "message": "Thank you. We will contact you soon to confirm your booking.",
+      "backHome": "Back to Home"
+    },
+    "error": {
+      "title": "An error occurred",
+      "message": "Sorry, an error occurred while submitting your request. Please try again.",
+      "tryAgain": "Try Again"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Photos from our previous trips",
+    "categories": {
+      "all": "All",
+      "makkah": "Makkah",
+      "madinah": "Madinah",
+      "hotels": "Hotels",
+      "transport": "Transport"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to the most common questions",
+    "questions": [
+      {
+        "q": "What documents are required for Hajj or Umrah?",
+        "a": "You need a valid passport for at least 6 months, a personal photo, vaccination certificate, and any additional documents according to your nationality."
+      },
+      {
+        "q": "How long does visa processing take?",
+        "a": "Visa processing usually takes 3 to 7 business days, but we recommend applying early."
+      },
+      {
+        "q": "Do prices include flight tickets?",
+        "a": "Yes, all our packages include round-trip flight tickets, accommodation, transportation, and meals."
+      },
+      {
+        "q": "Can I cancel my booking?",
+        "a": "Yes, you can cancel according to our cancellation policy. Please refer to the terms and conditions."
+      },
+      {
+        "q": "Do you provide guides during the trip?",
+        "a": "Yes, all our trips are accompanied by experienced guides to help you perform the rituals."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here to serve you",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending..."
+    },
+    "info": {
+      "address": "Address",
+      "addressValue": "Riyadh, Saudi Arabia",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Working Hours",
+      "hoursValue": "Saturday - Thursday: 9:00 AM - 6:00 PM"
+    },
+    "whatsapp": "Contact via WhatsApp",
+    "success": "Your message has been sent successfully!",
+    "error": "An error occurred. Please try again."
+  },
+  "footer": {
+    "about": "We are a company specialized in organizing Hajj and Umrah trips, providing distinguished services that ensure the comfort and safety of our guests.",
+    "quickLinks": "Quick Links",
+    "services": "Our Services",
+    "followUs": "Follow Us",
+    "rights": "All Rights Reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "readMore": "Read More",
+    "viewDetails": "View Details",
+    "backToHome": "Back to Home",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "update": "Update",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No"
+  }
+}
